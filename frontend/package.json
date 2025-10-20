@@ -1,0 +1,50 @@
+{
+  "name": "sudoku-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Modern web-based Sudoku game - Frontend",
+  "author": "Jared Egolf",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JaredEgolf/sudoku.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JaredEgolf/sudoku/issues"
+  },
+  "homepage": "https://github.com/JaredEgolf/sudoku#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "install": "^0.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@testing-library/jest-dom": "6.4.6",
+    "@testing-library/react": "14.2.2",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.7",
+    "@typescript-eslint/eslint-plugin": "7.18.0",
+    "@typescript-eslint/parser": "7.18.0",
+    "eslint": "8.57.0",
+    "eslint-plugin-react": "7.37.2",
+    "jsdom": "24.0.0",
+    "playwright": "^1.48.2",
+    "prettier": "3.3.3",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.8",
+    "vitest": "^2.0.5"
+  }
+}

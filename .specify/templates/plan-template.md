@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Project MUST explicitly address for this feature:
+1. Clean UI: List UI components impacted; confirm accessibility (focus states, contrast) plan.
+2. Clear Documented Code: Identify modules needing docs updates; draft docstring checklist.
+3. Test Coverage Discipline: Define expected new coverage % delta; enumerate unit/integration/UI tests.
+4. Extensibility & Modularity: State extension points touched; confirm no circular dependencies introduced.
+
+Failure to document one item above blocks progression beyond Gate 0.
 
 ## Project Structure
 

@@ -1,0 +1,49 @@
+{
+  "name": "sudoku-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modern web-based Sudoku game - Backend API",
+  "author": "Jared Egolf",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JaredEgolf/sudoku.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JaredEgolf/sudoku/issues"
+  },
+  "homepage": "https://github.com/JaredEgolf/sudoku#readme",
+  
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/api/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/api/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "9.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/express": "^4.17.23",
+    "@types/node": "20.11.30",
+    "@typescript-eslint/eslint-plugin": "7.18.0",
+    "@typescript-eslint/parser": "7.18.0",
+    "eslint": "8.57.0",
+    "playwright": "^1.56.1",
+    "prettier": "3.3.3",
+  "ts-node-dev": "2.0.0",
+  "ts-node": "10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^2.0.5"
+  }
+}

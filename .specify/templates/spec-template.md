@@ -84,16 +84,18 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-UI-001**: UI MUST provide accessible focus indication for all interactive elements (contrast AA or better).
+- **FR-UI-002**: UI MUST visually differentiate selected Sudoku cell and conflicting numbers.
+- **FR-DOC-001**: Added feature logic MUST include module-level docstring with purpose, inputs, outputs.
+- **FR-TEST-001**: Feature MUST introduce unit tests covering core logic paths (≥85% lines for new modules).
+- **FR-TEST-002**: Feature MUST include at least one integration test validating end-to-end user story flow.
+- **FR-EXT-001**: New components MUST not create circular dependencies (automated check TBD).
+- **FR-EXT-002**: Adding a variant (if applicable) MUST require only new config + component, no edits to solver core.
 
-*Example of marking unclear requirements:*
+*Examples marking unclear requirements:*
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **FR-UI-XXX**: Needs clarification: color theme adaptation for high-contrast mode not specified.
+- **FR-TEST-XXX**: Needs clarification: end-to-end test framework choice (Playwright vs. Cypress) not confirmed.
 
 ### Key Entities *(include if feature involves data)*
 
@@ -109,8 +111,8 @@
 
 ### Measurable Outcomes
 
-- **SC-001**: [Measurable metric, e.g., "Users can complete account creation in under 2 minutes"]
-- **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
-- **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
-- **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+- **SC-001**: User can enter any digit into a cell with visual feedback <100ms.
+- **SC-002**: New module test coverage ≥85% lines; critical solver logic 100% branch coverage.
+- **SC-003**: Accessibility audit yields 0 critical WCAG AA violations for new UI.
+- **SC-004**: Adding a second puzzle variant requires ≤3 new source files + tests (no existing core modifications).
 

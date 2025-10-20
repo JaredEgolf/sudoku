@@ -1,0 +1,153 @@
+openapi: 3.0.3
+info:
+  title: Sudoku Web Play API
+  version: 1.0.0
+paths:
+  /puzzle/new:
+    post:
+      summary: Generate a new Sudoku puzzle
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                difficulty:
+                  type: string
+                  enum: [Easy, Medium, Hard]
+      responses:
+        '200':
+          description: Puzzle generated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Puzzle'
+  /state/save:
+    post:
+      summary: Save current game state
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameState'
+      responses:
+        '200':
+          description: State saved
+  /state/{sessionId}:
+    get:
+      summary: Load saved game state for session
+      parameters:
+        - name: sessionId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Game state loaded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameState'
+  /validate:
+    post:
+      summary: Validate current puzzle state
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameState'
+      responses:
+        '200':
+          description: Validation result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidationResult'
+components:
+  schemas:
+    Puzzle:
+      type: object
+      properties:
+        id:
+          type: string
+        difficulty:
+          type: string
+        initialClues:
+          type: integer
+        initialGrid:
+          type: array
+          items:
+            type: array
+            items:
+              type: integer
+        solutionGrid:
+          type: array
+          items:
+            type: array
+            items:
+              type: integer
+    GameState:
+      type: object
+      properties:
+        sessionId:
+          type: string
+        puzzleId:
+          type: string
+        cells:
+          type: array
+          items:
+            $ref: '#/components/schemas/Cell'
+        timerStart:
+          type: string
+          format: date-time
+        elapsed:
+          type: integer
+        difficulty:
+          type: string
+        status:
+          type: string
+        movesCount:
+          type: integer
+    Cell:
+      type: object
+      properties:
+        row:
+          type: integer
+        col:
+          type: integer
+        initialValue:
+          type: integer
+          nullable: true
+        userValue:
+          type: integer
+          nullable: true
+        conflictState:
+          type: string
+        readonly:
+          type: boolean
+    ValidationResult:
+      type: object
+      properties:
+        conflicts:
+          type: array
+          items:
+            type: object
+            properties:
+              cellRef:
+                type: object
+                properties:
+                  row:
+                    type: integer
+                  col:
+                    type: integer
+              type:
+                type: string
+        isComplete:
+          type: boolean
+        timestamp:
+          type: string
+          format: date-time

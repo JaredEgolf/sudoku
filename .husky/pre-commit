@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Basic lint + test stub (fast) - extend later
+
+if [ -d frontend ]; then
+  (cd frontend && npx eslint . --ext .ts,.tsx >/dev/null 2>&1 || { echo 'Frontend lint failed'; exit 1; })
+fi
+if [ -d backend ]; then
+  (cd backend && npx eslint . --ext .ts >/dev/null 2>&1 || { echo 'Backend lint failed'; exit 1; })
+fi
+
+echo "Pre-commit checks passed (basic)."

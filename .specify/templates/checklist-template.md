@@ -1,6 +1,6 @@
-# [CHECKLIST TYPE] Checklist: [FEATURE NAME]
+# Review Checklist: [FEATURE NAME]
 
-**Purpose**: [Brief description of what this checklist covers]
+**Purpose**: Enforce constitution principles (Clean UI, Documented Code, Test Coverage Discipline, Extensibility) for this feature.
 **Created**: [DATE]
 **Feature**: [Link to spec.md or relevant documentation]
 
@@ -20,22 +20,43 @@
   ============================================================================
 -->
 
-## [Category 1]
+## UI & Accessibility
 
-- [ ] CHK001 First checklist item with clear action
-- [ ] CHK002 Second checklist item
-- [ ] CHK003 Third checklist item
+- [ ] UI-001 All interactive elements have focus styles & ARIA labels
+- [ ] UI-002 Contrast AA verified (no critical violations)
+- [ ] UI-003 Selected cell & conflict states visually distinct
+- [ ] UI-004 No inline style duplication; shared tokens used
 
-## [Category 2]
+## Documentation
 
-- [ ] CHK004 Another category item
-- [ ] CHK005 Item with specific criteria
-- [ ] CHK006 Final item in this category
+- [ ] DOC-001 Module/docstrings added for new logic
+- [ ] DOC-002 Non-obvious algorithms explained (rationale)
+- [ ] DOC-003 Updated docs/ui-components.md with new props
+- [ ] DOC-004 README or architecture updated if structure changed
+
+## Testing & Coverage
+
+- [ ] TEST-001 Unit tests added (list file paths)
+- [ ] TEST-002 Integration tests cover primary user story
+- [ ] TEST-003 UI tests cover keyboard navigation & errors
+- [ ] TEST-004 Coverage ≥85% (solver critical paths 100%)
+
+## Extensibility
+
+- [ ] EXT-001 No circular dependencies (automated or manual check)
+- [ ] EXT-002 New feature localized without unrelated core edits
+- [ ] EXT-003 Public contracts stable or version bumped appropriately
+
+## Quality Gates
+
+- [ ] QG-001 Constitution Check section completed in plan.md
+- [ ] QG-002 Tests executed & all green
+- [ ] QG-003 Coverage report attached to PR
+- [ ] QG-004 Complexity tracking updated if deviations
 
 ## Notes
 
-- Check items off as completed: `[x]`
-- Add comments or findings inline
-- Link to relevant resources or documentation
-- Items are numbered sequentially for easy reference
+- Provide evidence links (coverage report, accessibility audit)
+- Mark items `[x]` when satisfied; add rationale for any waiver
+- Waivers require maintainer approval & tracking issue
 
