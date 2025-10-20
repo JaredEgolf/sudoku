@@ -1,6 +1,6 @@
 # Sudoku Web Application
 
-> **🤖 Built with AI in ~2 Hours**: This entire application was created using the [GitHub Copilot SpecKit](https://github.com/DannyMac180/speckit) in approximately 2 real hours of development time. The SpecKit provides a constitution-driven, specification-first workflow that enabled rapid development of this full-stack application with comprehensive testing, documentation, and accessibility features built-in from the start.
+> **🤖 Built with AI in ~2 Hours**: This entire application was created using the [GitHub Copilot Spec-Kit](https://github.com/github/spec-kit) in approximately 2 real hours of development time. The SpecKit provides a constitution-driven, specification-first workflow that enabled rapid development of this full-stack application with comprehensive testing, documentation, and accessibility features built-in from the start.
 
 A modern, accessible web-based Sudoku game built with React and Node.js. Play Sudoku directly in your browser with an intuitive interface, keyboard navigation, and real-time conflict detection.
 
